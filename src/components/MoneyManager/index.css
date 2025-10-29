@@ -1,0 +1,106 @@
+.app-container {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.responsive-container {
+  width: 90%;
+  max-width: 800px;
+}
+
+.header-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.heading {
+  color: #475569;
+  font-size: 26px;
+}
+
+.header-content {
+  color: #475569;
+}
+
+.money-manager-text {
+  color: #0b69ff;
+  font-weight: bold;
+}
+
+.transaction-details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.transaction-form {
+  width: 45%;
+  background-color: #f9fafb;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.transaction-header {
+  font-size: 18px;
+  color: #334155;
+}
+
+.input-label {
+  font-size: 13px;
+  color: #334155;
+  margin-top: 10px;
+  display: block;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.history-container {
+  width: 50%;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.transactions-table {
+  list-style-type: none;
+  padding: 0;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #334155;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 8px;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  color: #475569;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
