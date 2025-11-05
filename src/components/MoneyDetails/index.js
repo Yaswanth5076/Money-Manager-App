@@ -13,7 +13,9 @@ const MoneyDetails = props => {
         />
         <div>
           <p className="money-text">Your Balance</p>
-          <p className="money-amount" data-testid="balanceAmount">Rs {balanceAmount}</p>
+          <p className="money-amount" data-testid="balanceAmount">
+            Rs {balanceAmount}
+          </p>
         </div>
       </div>
 
@@ -25,7 +27,9 @@ const MoneyDetails = props => {
         />
         <div>
           <p className="money-text">Your Income</p>
-          <p className="money-amount" data-testid="incomeAmount">Rs {incomeAmount}</p>
+          <p className="money-amount" data-testid="incomeAmount">
+            Rs {incomeAmount}
+          </p>
         </div>
       </div>
 
@@ -37,7 +41,9 @@ const MoneyDetails = props => {
         />
         <div>
           <p className="money-text">Your Expenses</p>
-          <p className="money-amount" data-testid="expensesAmount">Rs {expensesAmount}</p>
+          <p className="money-amount" data-testid="expensesAmount">
+            Rs {expensesAmount}
+          </p>
         </div>
       </div>
     </div>
@@ -45,4 +51,3 @@ const MoneyDetails = props => {
 }
 
 export default MoneyDetails
-

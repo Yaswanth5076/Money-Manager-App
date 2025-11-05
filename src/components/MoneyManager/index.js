@@ -7,8 +7,8 @@ import MoneyDetails from '../MoneyDetails'
 import './index.css'
 
 const transactionTypeOptions = [
-  { optionId: 'INCOME', displayText: 'Income' },
-  { optionId: 'EXPENSES', displayText: 'Expenses' },
+  {optionId: 'INCOME', displayText: 'Income'},
+  {optionId: 'EXPENSES', displayText: 'Expenses'},
 ]
 
 class MoneyManager extends Component {
@@ -22,7 +22,7 @@ class MoneyManager extends Component {
   deleteTransaction = id => {
     const {transactionsList} = this.state
     const updatedList = transactionsList.filter(
-      eachTransaction => eachTransaction.id !== id
+      eachTransaction => eachTransaction.id !== id,
     )
     this.setState({transactionsList: updatedList})
   }
@@ -34,7 +34,7 @@ class MoneyManager extends Component {
       return
     }
     const typeOption = transactionTypeOptions.find(
-      each => each.optionId === optionId
+      each => each.optionId === optionId,
     )
     const {displayText} = typeOption
     const newTransaction = {
@@ -53,7 +53,8 @@ class MoneyManager extends Component {
   }
 
   onChangeTitleInput = event => this.setState({titleInput: event.target.value})
-  onChangeAmountInput = event => this.setState({amountInput: event.target.value})
+  onChangeAmountInput = event =>
+    this.setState({amountInput: event.target.value})
   onChangeOptionId = event => this.setState({optionId: event.target.value})
 
   getIncome = () => {
@@ -147,7 +148,9 @@ class MoneyManager extends Component {
                   </option>
                 ))}
               </select>
-              <button type="submit" className="button">Add</button>
+              <button type="submit" className="button">
+                Add
+              </button>
             </form>
 
             <div className="history-container">
@@ -175,4 +178,3 @@ class MoneyManager extends Component {
 }
 
 export default MoneyManager
-
